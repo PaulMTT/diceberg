@@ -1,8 +1,11 @@
 name: Hello World
-on: [push]
+on:
+  pull_request:
+
 jobs:
   Hello-World-Job:
     runs-on:
       - codebuild-PaulMTT-diceberg-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
-      - run: echo "Hello World"
+      - run: echo "Hello World!"
+      - run: docker image list
