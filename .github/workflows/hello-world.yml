@@ -1,5 +1,8 @@
 name: Hello World
-on: [push]
+on:
+  push:
+  pull_request:
+
 jobs:
   Hello-World-Job:
     runs-on:
