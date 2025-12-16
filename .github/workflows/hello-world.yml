@@ -8,3 +8,4 @@ jobs:
       - codebuild-PaulMTT-diceberg-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - run: echo "Hello World!"
+      - run: docker image list
